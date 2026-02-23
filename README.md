@@ -1,21 +1,33 @@
-<<<<<<< HEAD
-# React + Vite
+# 💸 ExpenseLens
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A Smart Expense Tracking Web App built with **React + Node.js + lowdb**.  
+Manage your salary, track expenses, and view detailed financial analytics.
 
-Currently, two official plugins are available:
+## 🚀 Features
+- 💰 Monthly salary setup and balance tracking  
+- 📊 Interactive dashboard with insights  
+- 🔔 Salary reminders & low balance alerts  
+- 🧾 Add, edit, delete expenses with date and bill upload  
+- 👤 Login using username/email  
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🛠️ Tech Stack
+**Frontend:** React, Vite, Material UI  
+**Backend:** Node.js, Express.js, lowdb  
+**Database:** JSON file (local)
 
-## React Compiler
+## ⚙️ Setup Instructions
+```bash
+# Clone repository
+git clone https://github.com/dharshuupriya/ExpenseLens.git
+cd ExpenseLens
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# Install frontend dependencies
+npm install
 
-## Expanding the ESLint configuration
+# Run frontend
+npm run dev
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# ExpenseLens
-Smart Expense Tracker built with React + Node.js + lowdb
->>>>>>> 5da33a89e4a4dcab92f61cd5a2f3bc106abd7f47
+# Backend
+cd server
+npm install
+npm run dev
