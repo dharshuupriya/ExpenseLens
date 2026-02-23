@@ -11,6 +11,12 @@
       "username": "Developer",
       "email": "Demo@gmail.com",
       "password": "$2b$10$pOtVYJSIcoG00CKPN65C7eZe0LY8jJsRz31wjdPp8eQvJdF27jgbe"
+    },
+    {
+      "id": "1771845249377",
+      "username": "joe",
+      "email": "joe@gmail.com",
+      "password": "$2b$10$d3mt0MJuwy0Nf7A61gYfKOVsroH8rC/HW7WDcHciHap5W9Zbwd.4q"
     }
   ],
   "expenses": []
