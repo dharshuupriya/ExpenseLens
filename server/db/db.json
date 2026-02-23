@@ -1,0 +1,17 @@
+{
+  "users": [
+    {
+      "id": "1771830317684",
+      "username": "Dev",
+      "email": "Dev@gmail.com",
+      "password": "$2b$10$p68OTaQPT58T/XkjaIYyieMW8VJms597HtKTlx5HHdnlsz1GRmzR2"
+    },
+    {
+      "id": "1771831311146",
+      "username": "Developer",
+      "email": "Demo@gmail.com",
+      "password": "$2b$10$pOtVYJSIcoG00CKPN65C7eZe0LY8jJsRz31wjdPp8eQvJdF27jgbe"
+    }
+  ],
+  "expenses": []
+}
